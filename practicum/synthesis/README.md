@@ -8,10 +8,16 @@ Abbreviations: Electroencephalography (EEG), functional magnetic resonance imagi
 
 - [`gap-analysis-stub.md`](./gap-analysis-stub.md) -- starter gap analysis, one row per strand. Identifies the most visible coverage gap each strand has against the demo's target thesis. The boomerang from Stage 5 (paper-review) writes new rows here when reviewer findings surface gaps not yet listed.
 
-## To be added during the dry-run
+## Phase 2 documents (completed 2026-06-05)
 
-- `perspective-by-method.md` -- a 4-by-N matrix of analytical perspective (rows: psychophysics, action, language, emotion) by EEG analysis method (columns: ISC, time-resolved regression, frequency-band tracking, classification). Each cell summarises how well-established the combination is and cites the supporting paper-cards.
-- `signal-to-noise-ladder.md` -- a ranking of the four perspectives by typical EEG signal-to-noise ratio under naturalistic viewing, with citation evidence per ranking position.
+- [`psychophysics-ontology.md`](./psychophysics-ontology.md) -- hierarchical category tree for Strand A; 2 categories, 4 entries.
+- [`action-ontology.md`](./action-ontology.md) -- hierarchical category tree for Strand B; 3 categories, 4 entries.
+- [`language-ontology.md`](./language-ontology.md) -- hierarchical category tree for Strand C; 4 categories, 4 entries.
+- [`emotion-ontology.md`](./emotion-ontology.md) -- hierarchical category tree for Strand D; 2 categories, 3 entries.
+- [`perspective-by-method.md`](./perspective-by-method.md) -- 4-perspective × 4-method matrix; rates how well-established each combination is and cites supporting cards.
+- [`signal-to-noise-ladder.md`](./signal-to-noise-ladder.md) -- ranking of four perspectives by EEG SNR under naturalistic viewing: psychophysics (T1) > language (T2) > action (T3) > emotion (T4).
+- [`gap-analysis.md`](./gap-analysis.md) -- three-column gap analysis (covers / does not cover / Phase 3 input) per strand plus four cross-strand patterns. Supersedes gap-analysis-stub.md.
+- [`scope-diagram.md`](./scope-diagram.md) -- prose boundary statement plus ASCII corpus map with SNR tiers and card abbreviations.
 
 ## Citation conventions
 

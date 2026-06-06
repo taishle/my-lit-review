@@ -1,0 +1,9 @@
+{
+  "doi": "10.1016/j.bandl.2016.04.008",
+  "source_url": "https://doi.org/10.1016/j.bandl.2016.04.008",
+  "retrieved_at": "2026-06-05",
+  "pdf_sha256": null,
+  "pdf_license": "publisher-paywall",
+  "redistribution_ok": false,
+  "notes": "Elsevier Brain and Language; opencite retrieved markdown despite paywall flag (is_oa: true in S2). source.md is the full-text markdown extraction."
+}

@@ -2,12 +2,12 @@
 
 ## 1. Speech-elicited responses in continuous listening
 
-- [crosse-2016-mtrf](./crosse-2016-mtrf/card.md) -- Crosse et al. 2016, Frontiers in Human Neuroscience. mTRF Toolbox; speech-tracking under continuous naturalistic listening. *(seed card pending opencite retrieval, see seed-cards-todo.md)*
+- [crosse-2016-mtrf](./crosse-2016-mtrf/card.md) -- Crosse et al. 2016, Frontiers in Human Neuroscience. mTRF Toolbox: regularised ridge regression for forward/backward TRFs between continuous EEG and continuous speech features; standard toolbox for speech tracking. Full text archived.
 
 ## 2. Narrative comprehension and the hierarchy of timescales
 
-- [lerner-2011-timescales](./lerner-2011-timescales/card.md) -- Lerner et al. 2011, Journal of Neuroscience. Topographic mapping of a hierarchy of timescales in language comprehension. *(seed card pending)*
-- [brennan-2016-narrative-eeg](./brennan-2016-narrative-eeg/card.md) -- Brennan et al. 2016, Brain and Language. EEG signatures of narrative comprehension. *(seed card pending)*
+- [lerner-2011-timescales](./lerner-2011-timescales/card.md) -- Lerner et al. 2011, Journal of Neuroscience. fMRI ISC during scrambled story (word/sentence/paragraph) maps TRW gradient from A1 to TPJ/mPFC; the language hierarchy reference. Full text archived.
+- [brennan-2016-narrative-eeg](./brennan-2016-narrative-eeg/card.md) -- Brennan et al. 2016, Brain and Language. fMRI evidence that hierarchical grammars predict left ATL/PTL timecourses during naturalistic narrative; dissociates hierarchical from Markov syntactic processing.
 
 ## 3. Semantic networks during continuous viewing
 
