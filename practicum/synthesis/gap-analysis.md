@@ -46,4 +46,73 @@ Stimuli across the corpus are highly heterogeneous: Walking Dead (dmochowski-201
 
 ## Boomerang log (appended by Phase 4 paper-review)
 
-*(Empty — to be populated when /manuscript:paper-review runs on the direction paper draft)*
+### Review run — 2026-06-12
+
+**Overall verdict:** Major revision. Theoretical framing and SNR-ladder argument are coherent; developmental gap identification is the strongest original contribution. Two critical issues and six major concerns require action before any submission.
+
+---
+
+#### Critical issues (block publication)
+
+**C1 — Corpus terminates ~2016; a decade of directly relevant work is missing.**
+The absence claims in emotion (Section 5) and action (Section 3) are the paper's most policy-relevant findings, but they cannot be validated on a pre-2017 corpus. Specific missed work that directly bears on those claims:
+- *EEG ISC:* Poulsen et al. 2017 (*Scientific Reports*), Kaneshiro et al. 2020 (*NeuroImage*)
+- *mTRF / language:* Broderick et al. 2018 (*Current Biology*) — semantic dissimilarity tracking in EEG; Di Liberto et al. mTRF multi-level linguistic work — partially challenges the "hard SNR ceiling" claim for EEG semantics
+- *Event-boundary EEG:* Baldassano et al. 2017 (*Neuron*, fMRI HMM), Pu et al. (2020/2022), Keidel et al. 2021 — some EEG boundary work exists; the "untested" framing needs scoping
+- *Emotion EEG:* Zheng & Lu 2015 (*IEEE Trans. Autonomous Mental Dev.*), Duan et al. 2021 (SEED-IV) — continuous EEG emotion recognition under film clips; these are counterexamples to "three nested absences" as written
+- *HBN dataset:* Alexander et al. 2017 (*Scientific Data*) — primary HBN paper is not cited; Section 6 relies on the dataset but never references its description paper
+
+**Loop-back trigger → Phase 1:** Run targeted collection pass to add post-2016 papers in (a) EEG-ISC replication/scaling studies, (b) mTRF multilevel linguistic tracking, (c) EEG event-boundary work, (d) EEG emotion under film, (e) HBN dataset paper. Update strand cards and BibTeX files.
+
+**C2 — Kragel et al. 2019 DOI is unverified (flagged in the manuscript itself).**
+The 404-flagged citation must be resolved before submission. Reviewer notes the correct DOI is 10.1126/sciadv.aaw8262 and that it is open-access on PubMed Central (PMCID PMC6636984). Verify the claim it supports (emotion-discriminative information in visual cortex) against the full text; remove the inline error flag.
+
+**Loop-back trigger → Phase 1 (targeted):** Retrieve and verify Kragel 2019 via PubMed Central. Update `kragel-2019-emotion-classifiers/meta.json` and card.
+
+---
+
+#### Major concerns (require revision)
+
+**M1 — Language SNR ceiling vs. mTRF feasibility are not reconciled (Section 4).**
+Paper simultaneously claims a "hard SNR ceiling" for EEG semantic tracking and that mTRF infrastructure is "in place." Broderick et al. 2018 and Di Liberto multi-level work partially push back on the total-collapse framing. Revise to state what EEG language tracking can and cannot recover, with quantitative calibration from these post-2016 studies.
+
+**M2 — Action absence claim needs precise scoping (Section 3).**
+"Has not been tested in this corpus" implies a field-wide absence. Must be scoped explicitly as "within the reviewed literature through [year]" so as not to mislead readers about the current state.
+
+**M3 — Honey et al. 2012 TRW → scalp EEG inference is not in the cited paper (Section 2, para 4).**
+The claim that scalp EEG integrates short- and long-TRW contributions is the author's inference, not a Honey et al. finding. Should be flagged as interpretive.
+
+**M4 — Developmental gap claim needs quantitative grounding and HBN citation (Section 6).**
+The absence of developmental cohorts is real but rests on a pre-2017 corpus. Add Alexander et al. 2017 (primary HBN paper) and any published HBN EEG movie-watching analyses. If post-2017 developmental naturalistic-viewing studies exist (from updated corpus), they should narrow or qualify the gap claim.
+
+**M5 — Emotion section conflates deep limbic inaccessibility with ACC/PFC inaccessibility (Section 5).**
+ACC frontal midline theta (Fm-theta, Fz/FCz) is a documented EEG marker of affective processing (Cavanagh & Frank 2014, *Trends in Cognitive Sciences*; Inanaga 1998). The scalp-projection argument is valid for amygdala but overstated for ACC. Revise to distinguish deep subcortical vs. prefrontal affective signals.
+
+**M6 — EST "P300-adjacent" prediction is underspecified (Section 3, para 3).**
+Needs grounding in existing ERP evidence for event-boundary responses (Chen et al. 2017 *J. Cogn. Neurosci.*; Pu et al. 2020 *Neuropsychologia*: N400 at boundaries) to justify the specific component prediction.
+
+---
+
+#### Minor concerns
+
+- Section 2: ISC percentages (30% of cortex vs. 65% correlation) not contextualised as different metrics from different papers — add brief clarifying note.
+- Introduction: "methodological freedom" antecedent ambiguous — specify it refers to freedom from an explicit stimulus model.
+- Section 2, para 3: R² range 36–43% is slightly inconsistent with r = 0.60–0.68 (r=0.68² = 0.46, not 0.43) — verify against Dmochowski 2014.
+- Abbreviation handling: "EST" defined but used only once (Section 3); bare "TRF" vs "mTRF" needs one-time parenthetical clarification in Section 4.
+- Working thesis/abstract: "clear translation paths" for language should acknowledge the SNR ceiling for internal consistency with Section 4 body.
+- Add acknowledgments, COI statement, and funding disclosure before any journal submission.
+
+---
+
+#### Phase loop-back actions
+
+| Priority | Action | Target |
+|---|---|---|
+| High | Retrieve Kragel 2019 via PMC; update card and meta.json | Phase 1 targeted |
+| High | Add post-2016 papers: mTRF linguistic tracking, EEG emotion under film, EEG event-boundary ERP, HBN dataset paper, EEG ISC scaling studies | Phase 1 collection pass |
+| High | Revise emotion "three nested absences" claim after corpus update | Phase 3 loop-back |
+| High | Revise language SNR ceiling argument with Broderick 2018 calibration | Phase 3 loop-back |
+| Medium | Add HBN primary citation (Alexander et al. 2017) to Section 6 | Phase 3 loop-back |
+| Medium | Scope action absence claim with explicit corpus date | Phase 3 loop-back |
+| Medium | Distinguish ACC/prefrontal from deep limbic in emotion scalp-projection argument | Phase 3 loop-back |
+| Low | Fix ISC percentage contextualisation, abbreviation cleanup, Dmochowski 2014 R² | Phase 3 loop-back |
